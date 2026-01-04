@@ -16,7 +16,7 @@ Real-time Python logging handler for Observo centralized logging platform.
 pip install observo-handler
 
 # Or install from source
-pip install git+https://github.com/yourusername/observo-handler.git
+pip install git+https://github.com/kennedy-ak/observo-handler.git
 
 # Or install locally
 pip install /path/to/observo-handler
@@ -170,5 +170,5 @@ MIT License
 
 ## Support
 
-- Documentation: https://github.com/yourusername/observo-handler
-- Issues: https://github.com/yourusername/observo-handler/issues
+- Documentation: https://github.com/kennedy-ak/observo-handler
+- Issues: https://github.com/kennedy-ak/observo-handler/issues
